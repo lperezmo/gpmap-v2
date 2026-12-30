@@ -19,7 +19,7 @@ stats_row(
     [
         ("Version", gpmap.__version__),
         ("Schema", "locked (SCHEMA.md)"),
-        ("Python", "3.10+"),
+        ("Python", "3.11+"),
     ]
 )
 

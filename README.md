@@ -40,7 +40,7 @@ Or with uv:
 uv add gpmap-v2
 ```
 
-Python 3.10+. Prebuilt wheels ship for Linux (x86_64, aarch64), macOS (x86_64, aarch64), and Windows (x64).
+Python 3.11+. Prebuilt wheels ship for Linux (x86_64, aarch64), macOS (x86_64, aarch64), and Windows (x64).
 
 ## Quick start
 

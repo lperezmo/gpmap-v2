@@ -3,7 +3,7 @@ name = "gpmap-v2"
 version = "1.0.2"
 description = "Genotype-phenotype map container and simulators, Rust-accelerated."
 readme = "README.md"
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 license = { file = "LICENSE" }
 authors = [{ name = "Luis Perez", email = "lperezmo@users.noreply.github.com" }]
 keywords = ["genotype", "phenotype", "epistasis", "biology", "fitness-landscape"]
@@ -13,7 +13,6 @@ classifiers = [
     "License :: OSI Approved :: MIT License",
     "Operating System :: OS Independent",
     "Programming Language :: Python :: 3",
-    "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
@@ -66,7 +65,7 @@ commit_message = "chore(release): v{version}"
 
 [tool.ruff]
 line-length = 100
-target-version = "py310"
+target-version = "py311"
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "N", "UP", "B", "SIM", "RUF"]
@@ -78,7 +77,7 @@ ignore = ["E501", "N803", "N806", "E741"]
 "tests/**/*.py" = ["B905"]
 
 [tool.mypy]
-python_version = "3.10"
+python_version = "3.11"
 strict = true
 files = ["python/gpmap"]
 

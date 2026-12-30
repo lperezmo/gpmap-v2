@@ -44,7 +44,7 @@ These are the load-bearing exports.
 ### Distribution
 
 - The PyPI distribution is now `gpmap-v2`. The import path stays `gpmap`.
-- Python 3.10+ required.
+- Python 3.11+ required.
 
 ### Encoding table
 

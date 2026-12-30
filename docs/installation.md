@@ -5,7 +5,7 @@ description: "Install gpmap-v2 from PyPI with uv or pip. Build from source with 
 
 # Install gpmap-v2
 
-gpmap-v2 ships prebuilt wheels for Linux (x86_64, aarch64), macOS (x86_64, aarch64), and Windows (x64). Python 3.10 or newer is required.
+gpmap-v2 ships prebuilt wheels for Linux (x86_64, aarch64), macOS (x86_64, aarch64), and Windows (x64). Python 3.11 or newer is required.
 
 ## Stable release
 
